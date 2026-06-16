@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Design Your Own T-Shirt</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#designer" aria-label="Design Your Own T-Shirt home">
+        <span class="brand-mark">DY</span>
+        <span>Design Your Own T-Shirt</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#designer">Designer</a>
+        <a href="#love-terms">Love Terms</a>
+        <a href="#templates">Templates</a>
+        <a href="#production">Production</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="designer-hero" id="designer">
+        <div class="studio-copy">
+          <p class="eyebrow">Custom Gen Z tee studio</p>
+          <h1>Design your own T-shirt in minutes.</h1>
+          <p>
+            Pick a blank, type your phrase, tune the color and placement, then export
+            a print-ready SVG starter for your drop.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#customizer">Start Designing</a>
+            <button class="button secondary" type="button" id="randomizeTop">Random Look</button>
+          </div>
+        </div>
+
+        <div class="mockup-stage" aria-label="Live T-shirt preview">
+          <div class="shirt large-shirt" id="shirtPreview">
+            <div class="collar"></div>
+            <div class="custom-print" id="printPreview">
+              <div class="abstract-preview" id="abstractPreview" aria-hidden="true"></div>
+              <span id="previewAccent">2026</span>
+              <strong id="previewMain">AURA<br>CHECK</strong>
+              <small id="previewSub">points pending</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="customizer" id="customizer">
+        <div class="section-heading">
+          <p class="eyebrow">T-shirt builder</p>
+          <h2>Make the graphic yours</h2>
+        </div>
+
+        <div class="builder-grid">
+          <form class="control-panel" id="designForm">
+            <fieldset>
+              <legend>Text</legend>
+              <label>
+                Main line
+                <input id="mainText" type="text" maxlength="24" value="AURA CHECK">
+              </label>
+              <label>
+                Accent label
+                <input id="accentText" type="text" maxlength="16" value="2026">
+              </label>
+              <label>
+                Small caption
+                <input id="subText" type="text" maxlength="34" value="points pending">
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Blank</legend>
+              <div class="swatches" aria-label="T-shirt blank colors">
+                <button class="swatch active" type="button" data-shirt="#fffaf0" data-ink="#141414" style="--swatch:#fffaf0" aria-label="Ivory blank"></button>
+                <button class="swatch" type="button" data-shirt="#111111" data-ink="#fffaf0" style="--swatch:#111111" aria-label="Black blank"></button>
+                <button class="swatch" type="button" data-shirt="#30d9c8" data-ink="#141414" style="--swatch:#30d9c8" aria-label="Aqua blank"></button>
+                <button class="swatch" type="button" data-shirt="#465e34" data-ink="#fffaf0" style="--swatch:#465e34" aria-label="Moss blank"></button>
+                <button class="swatch" type="button" data-shirt="#d8c3ff" data-ink="#141414" style="--swatch:#d8c3ff" aria-label="Lilac blank"></button>
+                <button class="swatch" type="button" data-shirt="#172e59" data-ink="#fffaf0" style="--swatch:#172e59" aria-label="Indigo blank"></button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Print Style</legend>
+              <div class="segmented" aria-label="Print style">
+                <button class="segment active" type="button" data-style="stacked">Stacked</button>
+                <button class="segment" type="button" data-style="badge">Badge</button>
+                <button class="segment" type="button" data-style="poster">Poster</button>
+              </div>
+              <label>
+                Print color
+                <input id="printColor" type="color" value="#ff4f9b">
+              </label>
+              <label>
+                Shadow color
+                <input id="shadowColor" type="color" value="#30d9c8">
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Placement</legend>
+              <label>
+                Size
+                <input id="printSize" type="range" min="70" max="132" value="100">
+              </label>
+              <label>
+                Vertical position
+                <input id="printY" type="range" min="34" max="68" value="51">
+              </label>
+              <label class="toggle-row">
+                <input id="rotatePrint" type="checkbox" checked>
+                Slight tilt
+              </label>
+            </fieldset>
+
+            <div class="panel-actions">
+              <button class="button primary" type="button" id="downloadSvg">Download SVG</button>
+              <button class="button secondary" type="button" id="randomize">Random Look</button>
+            </div>
+          </form>
+
+          <aside class="phrase-panel" aria-label="Phrase presets">
+            <h3>Gen Z phrase presets</h3>
+            <div class="phrase-grid">
+              <button type="button" data-main="AURA CHECK" data-accent="2026" data-sub="points pending">Aura Check</button>
+              <button type="button" data-main="ATE AGAIN" data-accent="no crumbs" data-sub="outfit did the work">Ate Again</button>
+              <button type="button" data-main="LOCKED IN" data-accent="focus mode" data-sub="do not disturb the arc">Locked In</button>
+              <button type="button" data-main="DELULU DEPT" data-accent="manifesting" data-sub="self-confidence division">Delulu Dept</button>
+              <button type="button" data-main="LOWKEY ICON" data-accent="soft launch" data-sub="seen enough">Lowkey Icon</button>
+              <button type="button" data-main="MAIN CHARACTER" data-accent="camera ready" data-sub="scene one">Main Character</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="love-terms" id="love-terms">
+        <div class="section-heading">
+          <p class="eyebrow">Modern love presets</p>
+          <h2>Relationship terms with abstract artwork</h2>
+          <p>
+            Pick a term to load matching text, color, and an abstract symbol into the T-shirt designer.
+          </p>
+        </div>
+        <div class="term-grid" id="termGallery" aria-label="Modern relationship term presets"></div>
+      </section>
+
+      <section class="templates" id="templates">
+        <div class="section-heading">
+          <p class="eyebrow">Starting points</p>
+          <h2>Use a trend template, then customize it</h2>
+        </div>
+        <div class="template-grid">
+          <button type="button" data-main="SHELL SIGNAL" data-accent="coastal" data-sub="ocean mode">
+            <span>Mermaidcore</span>
+            <strong>Shell Signal</strong>
+          </button>
+          <button type="button" data-main="LAYER ERROR" data-accent="outfit 404" data-sub="tee over tee">
+            <span>Layer Max</span>
+            <strong>Layer Error</strong>
+          </button>
+          <button type="button" data-main="NO LOGO PLS" data-accent="identity" data-sub="not a placement">
+            <span>Anti-Logo</span>
+            <strong>No Logo Pls</strong>
+          </button>
+          <button type="button" data-main="PACK LIGHT" data-accent="field note" data-sub="urban trail">
+            <span>Utility</span>
+            <strong>Pack Light</strong>
+          </button>
+        </div>
+      </section>
+
+      <section class="production" id="production">
+        <div class="section-heading">
+          <p class="eyebrow">Production notes</p>
+          <h2>From mockup to first sample</h2>
+        </div>
+        <div class="production-grid">
+          <article>
+            <h3>Export</h3>
+            <p>Download the SVG, open it in Illustrator, Figma, Affinity, or Inkscape, then outline the text before print.</p>
+          </article>
+          <article>
+            <h3>Sample</h3>
+            <p>Start with one oversized heavyweight blank and test the graphic at 12 x 14 inches on chest placement.</p>
+          </article>
+          <article>
+            <h3>Drop</h3>
+            <p>Post the mockup, one fit video, and one close-up of the print texture before ordering inventory.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Design Your Own T-Shirt</span>
+      <span>Live customizer with downloadable SVG artwork.</span>
+    </footer>
+
+    <script src="app.js?v=designer"></script>
+  </body>
+</html>

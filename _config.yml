@@ -1,0 +1,17 @@
+title: Design Your Own T-Shirt
+description: A Gen Z T-shirt customizer with modern-love term presets and abstract SVG artwork.
+url: ""
+baseurl: ""
+
+markdown: kramdown
+plugins: []
+
+include:
+  - assets
+
+exclude:
+  - server.mjs
+  - README.md
+  - DEPLOY.md
+  - Gemfile
+  - Gemfile.lock
